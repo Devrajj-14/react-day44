@@ -180,6 +180,8 @@ function renderEmployeeTable() {
 
 /* ===================================================
    UC5 - Reset Employee Payroll Form
+   Clears all fields, errors, profile selection,
+   and resets salary display to default value.
 =================================================== */
 function handleReset() {
   document.getElementById('payrollForm').reset();
