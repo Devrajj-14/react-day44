@@ -136,6 +136,8 @@ function handleSave() {
 
 /* ===================================================
    UC4 - Save Employee Payroll Object to Local Storage
+   Uses localStorage to persist records as a JSON array.
+   Data survives browser refresh and session restarts.
 =================================================== */
 const STORAGE_KEY = 'employeePayrollList';
 
