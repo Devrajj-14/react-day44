@@ -105,6 +105,8 @@ function validateForm() {
 
 /* ===================================================
    UC3 - On Save Create Employee Payroll Object
+   Validates form, creates EmployeePayroll object,
+   logs it to console, then delegates to UC4 for storage.
 =================================================== */
 function handleSave() {
   if (!validateForm()) return;
