@@ -1,0 +1,177 @@
+/* ===== Reset & Base ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  min-height: 100vh;
+  padding: 30px 16px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding: 36px 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 28px;
+  font-size: 1.8rem;
+}
+
+/* ===== Form Groups ===== */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2c3e50;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus,
+.form-group textarea:focus {
+  border-color: #3498db;
+}
+
+/* ===== Profile Pics ===== */
+.profile-pics {
+  display: flex;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.profile-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid transparent;
+  object-fit: cover;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.profile-img:hover { transform: scale(1.08); }
+.profile-img.selected { border-color: #3498db; }
+
+/* ===== Radio & Checkbox ===== */
+.radio-group, .checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.radio-group label, .checkbox-group label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* ===== Salary Range ===== */
+input[type="range"] {
+  width: 100%;
+  accent-color: #3498db;
+  margin-top: 6px;
+}
+
+#salaryDisplay {
+  color: #3498db;
+  font-weight: 700;
+}
+
+/* ===== Error Messages ===== */
+.error {
+  display: block;
+  color: #e74c3c;
+  font-size: 0.82rem;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+/* ===== Buttons ===== */
+.btn-group {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#saveBtn {
+  background: #3498db;
+  color: #fff;
+}
+
+#saveBtn:hover { background: #2980b9; transform: translateY(-1px); }
+
+#resetBtn {
+  background: #ecf0f1;
+  color: #555;
+}
+
+#resetBtn:hover { background: #dfe6e9; transform: translateY(-1px); }
+
+/* ===== Employee Table ===== */
+.employee-list {
+  margin-top: 36px;
+}
+
+.employee-list h2 {
+  color: #2c3e50;
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+}
+
+#employeeTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+#employeeTable th {
+  background: #3498db;
+  color: #fff;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+#employeeTable td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+#employeeTable tr:nth-child(even) td { background: #f8f9fa; }
+#employeeTable tr:hover td { background: #eaf4fb; }
